@@ -1,0 +1,62 @@
+menu "Butterfly Voice Transformer"
+
+    config BUTTERFLY_I2S_BCK_PIN
+        int "I2S BCK pin"
+        default 4
+
+    config BUTTERFLY_I2S_WS_PIN
+        int "I2S WS/LRCK pin"
+        default 5
+
+    config BUTTERFLY_I2S_DIN_PIN
+        int "I2S DIN (mic data in) pin"
+        default 6
+
+    config BUTTERFLY_I2S_DOUT_PIN
+        int "I2S DOUT (speaker data out) pin"
+        default 7
+
+    config BUTTERFLY_SAMPLE_RATE_HZ
+        int "Default sample rate (Hz)"
+        default 16000
+
+    config BUTTERFLY_FRAME_MS
+        int "VAD frame length (ms)"
+        default 20
+
+    config BUTTERFLY_VAD_THRESHOLD
+        int "VAD energy threshold"
+        default 450
+
+    config BUTTERFLY_VAD_SILENCE_MS
+        int "End-of-speech silence (ms)"
+        default 500
+
+    config BUTTERFLY_MIN_UTTER_MS
+        int "Minimum utterance length (ms)"
+        default 200
+
+    config BUTTERFLY_UTTER_MAX_MS
+        int "Maximum utterance length (ms)"
+        default 2000
+
+    config BUTTERFLY_VOICE_MAP_MAX_ENTRIES
+        int "Max voice map entries"
+        default 64
+
+    config BUTTERFLY_MOCK_ASR
+        bool "Enable mock ASR"
+        default y
+
+    config BUTTERFLY_MOCK_FIXED_ID
+        int "Mock ASR fixed ID"
+        depends on BUTTERFLY_MOCK_ASR
+        default 1
+
+    config BUTTERFLY_MOCK_FIXED_CONF
+        int "Mock ASR fixed confidence x100"
+        depends on BUTTERFLY_MOCK_ASR
+        default 90
+
+endmenu
+

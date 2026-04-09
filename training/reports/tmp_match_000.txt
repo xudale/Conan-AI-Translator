@@ -1,0 +1,4 @@
+﻿query=training\娴嬭瘯\000.wav
+rank1: id=52 text=鎴戝湪鍖椾含 score=1.880292
+rank2: id=54 text=鏉庢湅绋?score=1.928987
+rank3: id=51 text=鏅氬畨 score=2.381815

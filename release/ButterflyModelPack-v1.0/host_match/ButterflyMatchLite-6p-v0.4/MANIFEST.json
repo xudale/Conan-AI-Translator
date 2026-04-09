@@ -1,0 +1,104 @@
+{
+  "name": "ButterflyMatchLite-6p-v0.4",
+  "template_ids": [
+    51,
+    52,
+    53,
+    54,
+    55,
+    56
+  ],
+  "template_count": 15,
+  "files": [
+    {
+      "id": 51,
+      "path": "model/templates/id_51/001 晚安.wav",
+      "sha256": "31b9ec59954b0b1989f5fd1a5d3961d2d179c08e5b5d48fba63cf6d7fc13613b",
+      "bytes": 124290
+    },
+    {
+      "id": 51,
+      "path": "model/templates/id_51/听懂我说什么2.wav",
+      "sha256": "0718115c10d4fa2cccdf939d82ee4f4c1333450c24954dc5f292c103d42f0cbf",
+      "bytes": 43052
+    },
+    {
+      "id": 51,
+      "path": "model/templates/id_51/我说什么365.wav",
+      "sha256": "46ea10924cb54073edc30ee771dad8f52a45fec2e562af677d121f23a0314ff5",
+      "bytes": 68994
+    },
+    {
+      "id": 52,
+      "path": "model/templates/id_52/002 我在北京.wav",
+      "sha256": "ef5ef5ec2172db7b669d32d35b2ed409c45fed034d6d961b53a920b2525bc190",
+      "bytes": 129068
+    },
+    {
+      "id": 52,
+      "path": "model/templates/id_52/我说什么465.wav",
+      "sha256": "cd179ed4c73ee5b04262be2910a466e16816ad0bb66b58537fcf8e283c26dc02",
+      "bytes": 71724
+    },
+    {
+      "id": 53,
+      "path": "model/templates/id_53/003 我是.wav",
+      "sha256": "1e439a4d855de2c9af5092ff7a1aafe07cc699f1966b5022b70418fc84010702",
+      "bytes": 92204
+    },
+    {
+      "id": 53,
+      "path": "model/templates/id_53/听懂我说什么16.wav",
+      "sha256": "0ae02a8f121ba6e976819b7ef37b1cd111003f4b7aaed2162ea92356950cab11",
+      "bytes": 56024
+    },
+    {
+      "id": 53,
+      "path": "model/templates/id_53/我说什么166.wav",
+      "sha256": "8fbfee563d4f07d4c0d915f05893362a06b9d1b62f0f9268c089ce3004291473",
+      "bytes": 57388
+    },
+    {
+      "id": 54,
+      "path": "model/templates/id_54/004 李朋程.wav",
+      "sha256": "6e030958180f8eeffa07c08be28c043c90b3a81c687961989a8fd6b29cd49174",
+      "bytes": 107224
+    },
+    {
+      "id": 54,
+      "path": "model/templates/id_54/听懂我说什么5.wav",
+      "sha256": "759caba99d35e531df7fca6416bd23c11ccb29ab788218a1b247acb57527e0ce",
+      "bytes": 60802
+    },
+    {
+      "id": 54,
+      "path": "model/templates/id_54/我说什么999.wav",
+      "sha256": "68aa1832e18b6e3b51fdf53ae4a79b45e99d704c329d77550a66f0d08f34c2a7",
+      "bytes": 81282
+    },
+    {
+      "id": 55,
+      "path": "model/templates/id_55/005 我知道了.wav",
+      "sha256": "2c5611b6d83ab9e7519a499f5df75cc44d9f42af869d9d255c64f884e90c22ab",
+      "bytes": 115416
+    },
+    {
+      "id": 55,
+      "path": "model/templates/id_55/听懂我说什么1.wav",
+      "sha256": "a5f329e37bf5337eb946a8f45d5cd4b42f3095391c46f749d08537f9b0292268",
+      "bytes": 67628
+    },
+    {
+      "id": 55,
+      "path": "model/templates/id_55/我说什么111.wav",
+      "sha256": "d138b638c827bd1418604a9edf9da5cd3e52f1e3ad0985a92b13606f0ecec097",
+      "bytes": 72408
+    },
+    {
+      "id": 56,
+      "path": "model/templates/id_56/006 你好.wav",
+      "sha256": "f98aac9c8baa1f24a3aa124adf57f7203ba91c351862bdbeaf9b3843cf3e9fa7",
+      "bytes": 90156
+    }
+  ]
+}

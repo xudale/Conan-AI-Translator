@@ -1,0 +1,40 @@
+{
+  "root": "training\\out_wav",
+  "total_files": 6,
+  "per_id": {
+    "id_51": {
+      "count": 1,
+      "total_s": 3.8826875
+    },
+    "id_52": {
+      "count": 1,
+      "total_s": 4.032
+    },
+    "id_53": {
+      "count": 1,
+      "total_s": 2.88
+    },
+    "id_54": {
+      "count": 1,
+      "total_s": 3.349375
+    },
+    "id_55": {
+      "count": 1,
+      "total_s": 3.605375
+    },
+    "id_56": {
+      "count": 1,
+      "total_s": 2.816
+    }
+  },
+  "durations_s": {
+    "min": 2.816,
+    "max": 4.032,
+    "avg": 3.427572916666666
+  },
+  "format": {
+    "sample_rate": 16000,
+    "channels": 1,
+    "bits": 16
+  }
+}

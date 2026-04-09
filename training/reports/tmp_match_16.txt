@@ -1,0 +1,4 @@
+﻿query=training\娴嬭瘯\鍚噦鎴戣浠€涔?6.wav
+rank1: id=53 text=鎴戞槸 score=0.000000
+rank2: id=51 text=鏅氬畨 score=2.558566
+rank3: id=55 text=鎴戠煡閬撲簡 score=2.578831
